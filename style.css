@@ -47,7 +47,6 @@ header ol li a {
 header ol li a:hover {
     color: black;
     background-color: rgb(203, 227, 0);
-    text-decoration: underline;
 }
 
 
@@ -60,39 +59,73 @@ main h1 {
     min-width: 600px;
     margin: 0 auto;
     text-align: center;
+    font-size: 50px;
 }
 
 .planos {
     display: flex;
-    margin: 0 auto;
+    margin: 0 200px;
+    align-items: stretch;
+    gap: 30px;
     justify-content: center;
 }
 
 .planos div {
-    color: white;
-    flex: 1;
     display: flex;
     flex-direction: column;
-    align-self: stretch;
+    color: white;
+    flex: 1 1 0;
     width: 320px;
-    margin: 50px;
-    padding: 50px;
-    gap: 5px;
+    min-width: 0;
+    min-height: 360px;
+    margin: 50px 0;
+    padding: 0 30px;
+    gap: 15px;
     background-color: #1F262C;
     border-radius: 20px;
 }
 
 .planos div h2 {
-    padding: 0 50px;
-    font-size: 40px;
-    margin: 0 30px;
+    display: block;
+    padding: 0 90px 10px 0;
+    font-size: 25px;
+    /* margin: 0 30px; */
     text-transform: uppercase;
     border-bottom: 1px solid rgb(203, 227, 0);
+    justify-content: flex-start;
 }
 
-footer {
-    background-color: #05080A;
+.valor--modificador {
+    text-transform: uppercase;
+    margin: 0px ;
+}
+
+.beneficios {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 0 0 10px;
+    padding-left: 20px;
+}
+
+.beneficios li {
+    text-transform: capitalize;
+}
+
+.beneficios li::marker {
+    color: rgb(203, 227, 0);
+}
+
+.planos div a {
+    background-color: rgb(203, 227, 0);
+    display: block;
     padding: 10px;
+    margin: auto 20px 20px;
     text-align: center;
-    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+    
 }
