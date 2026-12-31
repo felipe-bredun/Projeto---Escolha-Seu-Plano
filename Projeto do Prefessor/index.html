@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Price Cards</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo">MyServer</div>
+        <nav class="header__nav">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Planos</a></li>
+                <li><a href="#">Suporte</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+
+        <!-- Aqui o professor da uma dia, que nunca use elemento INLINE e nunca forme elementos pela TAG normal delas, como NAV, DIV ou LI. Pra não dar problema o ideal é usar classes para todos os elementos. -->
+    </header>
+
+    <h1 class="main-title">Escolha seu plano</h1>
+
+    <!-- CARDS -->
+
+    <!-- 
+        Daria para usar <div> para agrupar os 3 cards e <div> em cada um.
+         A <div> não é proibida: ela só não tem valor semântico (serve mais para layout/estilo).
+
+        Porém, como os 3 cards fazem parte do mesmo tema (comparação de preços),
+        o mais semântico é usar <section> como tag pai para agrupar essa seção.
+
+        Sobre cada card individual:
+        - Use <article> se cada plano fizer sentido sozinho (título, preço, benefícios e botão).
+        - Use <div> se o card for apenas um agrupamento visual sem significado próprio.
+    -->
+
+    <section class="pricing">
+        <div class="pricing-plano">
+            <h2 class="pricing-plan__title">Essescial</h2>
+            <p><span class="pricing-plan__price">R$ 3.95</span> / mês</p>
+            <!-- Aqui o 3.95 é um pouco maior que o / m~es, então vamos usar a tag SPAM que não tem semântica igual a DIV pra nos ajudar na estilização! -->
+            
+            <ul class="pricing-plan__features">
+                <li>1 website</li>
+                <li>1gb de armazenamento</li>
+                <li>10gb de tranferência</li>
+            </ul>
+
+            <a href="#" class="pricing-plan__cta">Assine Já</a>
+        </div>
+
+        <div class="pricing-plano">
+            <h2 class="pricing-plan__title">Premium</h2>
+            <p><span class="pricing-plan__price">R$ 7.95</span> / mês</p>
+            <!-- Aqui o 3.95 é um pouco maior que o / m~es, então vamos usar a tag SPAM que não tem semântica igual a DIV pra nos ajudar na estilização! -->
+            
+            <ul class="pricing-plan__features">
+                <li>5 website</li>
+                <li>3gb de armazenamento</li>
+                <li>tranferência ilimitada</li>
+                <li>10 horas de suporte mensais</li>
+            </ul>
+
+            <a href="#" class="pricing-plan__cta">Assine Já</a>
+        </div>
+
+        <div class="pricing-plano">
+            <h2 class="pricing-plan__title">Deluxe</h2>
+            <p><span class="pricing-plan__price">R$ 13.95</span> / mês</p>
+            <!-- Aqui o 3.95 é um pouco maior que o / m~es, então vamos usar a tag SPAM que não tem semântica igual a DIV pra nos ajudar na estilização! -->
+            
+            <ul class="pricing-plan__features">
+                <li>10 website</li>
+                <li>30gb de armazenamento</li>
+                <li>tranferência ilimitada</li>
+                <li>30 horas de suporte mensais</li>
+                <li>email personalizado</li>
+            </ul>
+
+            <a href="#" class="pricing-plan__cta">Assine Já</a>
+        </div>
+    </section>
+</body>
+</html>
